@@ -7,6 +7,12 @@ public class Helloctl {
 		int b= 20;
 		int sum =a+b;
 		System.out.println(sum);
+	
+		int c = 10;
+		int d= 20;
+		int summ =a+b;
+		System.out.println(summ);
 		
 	}
+	
 }
